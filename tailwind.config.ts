@@ -1,5 +1,4 @@
 import { withShurikenUI } from '@shuriken-ui/tailwind'
-import { join } from 'pathe'
 import defaultTheme from 'tailwindcss/defaultTheme'
 import colors from "tailwindcss/colors"
 /**
@@ -9,7 +8,7 @@ import colors from "tailwindcss/colors"
  * You can add/override your own customizations here.
  */
 export default withShurikenUI({
-  content: [join(__dirname, `/utils/**/*.ts`)], // Parse the utils folder for demo
+  content: ['./utils/**/*.ts'], // Parse the utils folder for demo
   safelist: [
     // Those classes are used in the pageTransition config in nuxt.config.ts
     'transition-all', 'duration-200', 'duration-75', 'ease-out', 'ease-in', 'opacity-0', 'opacity-100',
