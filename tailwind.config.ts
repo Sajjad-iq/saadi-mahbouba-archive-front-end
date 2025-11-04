@@ -1,13 +1,12 @@
-import { withShurikenUI } from '@shuriken-ui/tailwind'
-import defaultTheme from 'tailwindcss/defaultTheme'
-import colors from "tailwindcss/colors"
+const { withShurikenUI } = require('@shuriken-ui/tailwind')
+const colors = require("tailwindcss/colors")
 /**
  * This is the Tailwind config file for the demo.
  * It extends the default config from @shuriken-ui/tailwind
  *
  * You can add/override your own customizations here.
  */
-export default withShurikenUI({
+module.exports = withShurikenUI({
   content: ['./utils/**/*.ts'], // Parse the utils folder for demo
   safelist: [
     // Those classes are used in the pageTransition config in nuxt.config.ts
@@ -20,7 +19,7 @@ export default withShurikenUI({
       sans: ['Tajawal', 'sans-serif'],
       heading: ['Tajawal', 'sans-serif'],
       alt: ['Tajawal', 'sans-serif'],
-      mono: ['Fira Code Variable', ...defaultTheme.fontFamily.mono],
+      mono: ['Fira Code Variable', 'ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'Liberation Mono', 'Courier New', 'monospace'],
     },
     borderRadius:{
       DEFAULT:'4px',
