@@ -120,25 +120,9 @@ const onSubmit = async () => {
 </script>
 
 <template>
-  <div class="flex h-screen w-full flex-col items-center md:flex-row">
+  <div class="flex h-screen w-full flex-col items-center justify-center md:flex-row">
     <div
-      class="bg-muted-100 dark:bg-muted-900 hidden h-screen w-full md:w-1/2 lg:block xl:w-2/3"
-    >
-      <div
-        class="mx-auto flex size-full max-w-4xl items-center justify-center"
-      >
-        <!--Media image-->
-        <img
-          class="mx-auto max-w-xl"
-          src="~public/logo.png"
-          width="1200"
-          height="996"
-        >
-      </div>
-    </div>
-
-    <div
-      class="dark:bg-muted-800 flex h-screen w-full items-center justify-center bg-white px-6 md:mx-auto md:w-1/2 md:max-w-md lg:max-w-full lg:px-16 xl:w-1/3 xl:px-12"
+      class="dark:bg-muted-800 flex h-screen w-full items-center justify-center bg-white px-6 md:mx-auto md:w-full md:max-w-md lg:max-w-full lg:px-16 xl:px-12"
     >
       <div
         class="mx-auto flex size-full max-w-xs flex-col items-center justify-start gap-10 py-8"
