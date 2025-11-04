@@ -1,4 +1,4 @@
-const plugin = require('tailwindcss/plugin')
+import plugin from 'tailwindcss/plugin'
 
 /**
  * This plugin expose all colors from the tailwind config and adds them as CSS variables
@@ -6,7 +6,7 @@ const plugin = require('tailwindcss/plugin')
  *
  * This allows you to use them in your CSS/JS. (see layers/tairo/composables/tailwind.ts)
  */
-module.exports = plugin(({ addBase, theme }: any) => {
+export default plugin(({ addBase, theme }: any) => {
   addBase({
     ':root': extractColors(theme('colors')),
   })
